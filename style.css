@@ -1,0 +1,134 @@
+body{
+    font-family: "Georgia", serif;
+    margin:0;
+    background:#f7efe7;
+    color:#5f4333;
+}
+
+header{
+    background:#e8d7c5;
+    padding:25px;
+    border-bottom:4px solid #c59780;
+    text-align:center;
+}
+
+nav a{
+    margin:0 15px;
+    text-decoration:none;
+    color:#8b5e46;
+    font-weight:bold;
+    font-size:20px;
+}
+
+nav a:hover{
+    color:#5f4333;
+    text-decoration:underline;
+}
+
+.page{
+    max-width:950px;
+    margin:25px auto;
+    padding:20px;
+}
+
+.entete-photo{
+    width:100%;
+    height:190px;
+    background-image:url("cafepatis.jpg");
+    background-size:cover;
+    background-position:center;
+    border-radius:15px;
+    margin-bottom:25px;
+    box-shadow:0 4px 20px rgba(0,0,0,0);
+}
+
+.carte{
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 15px 15px rgba(0, 0, 0, 0);
+    margin-bottom:25px;
+}
+
+h1, h2, h3{
+    color:#8b5e46;
+    font-family:"Georgia", serif;
+}
+.carte img {
+    width: 50px;
+}
+
+.produits{
+    display:flex;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.article-produit{
+    width:200px;
+    background:white;
+    padding:15px;
+    border-radius:14px;
+    box-shadow:0 3px 12px rgba(0,0,0,0.12);
+    text-align:center;
+    text-decoration:none ;
+}
+.article-produit :hover{
+    text-decoration: underline ;
+} 
+
+.article-produit img{
+    width: 100px;
+    border-radius:12px;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    background:white;
+    
+}
+
+th, td{
+    padding:14px;
+    border:2px solid #e8d7c5;
+}
+
+th{
+    background:#f3e6db;
+    color:#5f4333;
+}
+
+input, textarea{
+    width:100%;
+    background:#f3e6db;
+    border:1px solid #d8c3b3;
+    padding:12px;
+    border-radius:10px;
+    margin-top:6px;
+}
+
+button{
+    background:#c59780;
+    border:none;
+    padding:12px 18px;
+    border-radius:10px;
+    color:white;
+    font-weight:bold;
+    margin-top:10px;
+    cursor:pointer;
+    font-size:15px;
+}
+
+button:hover{
+    background:#8b5e46;
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+    background:#e8d7c5;
+    color:#5f4333;
+    border-top:4px solid #c59780;
+}

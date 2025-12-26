@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Crêpes - Café Douillet</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Café Douillet</h1>
+      <nav>
+        <a href="index.html">Accueil</a>
+        <a href="menu.html">Menu</a>
+        <a href="about.html">À propos</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </header>
+
+    <div class="page">
+      <div class="carte">
+        <h2>Nos Crêpes</h2>
+        <p>Des crêpes chaudes préparées à la minute.</p>
+
+        <div class="produits">
+          <div class="article-produit">
+            <img src="Images/crepe.jpg" />
+            <h3>Crêpe Sucrée</h3>
+            <p>Sucre fin, douce et simple.</p>
+          </div>
+
+          <div class="article-produit">
+            <img src="Images/crepechoco.jpg" />
+            <h3>Crêpe Chocolat</h3>
+            <p>Nutella fondant + chocolat chaud.</p>
+          </div>
+
+          <div class="article-produit">
+            <img src="Images/crepefruit.jpg" />
+            <h3>Crêpe Fruits</h3>
+            <p>Banane, fraise, miel.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <footer>© 2025 Café Douillet</footer>
+  </body>
+</html>

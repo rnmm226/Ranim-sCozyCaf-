@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Accueil - Ranim's Cozy Café</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Ranim's Cozy Café</h1>
+      <nav>
+        <a href="index.html">Accueil</a>
+        <a href="menu.html">Menu</a>
+        <a href="about.html">À propos</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </header>
+
+    <div class="page">
+      <div class="entete-photo"></div>
+
+      <div class="carte">
+        <h2>Bienvenue au Ranim's Cozy Café</h2>
+        <p>
+          Un espace cosy et calme, parfait pour étudier, lire, travailler ou
+          simplement savourer un moment de douceur. Nos pâtisseries maison et
+          nos cafés chauds vous accompagnent dans vos journées.
+        </p>
+      </div>
+
+      <div class="carte">
+        <h2>Catégories</h2>
+        <p>Découvrez nos variétés selon vos envies.</p>
+
+        <div class="produits">
+          <div class="article-produit">
+            <a href="gateaux.html">
+              <img src="gateaux.jpg" />
+              <h3>Gâteaux</h3>
+            </a>
+          </div>
+
+          <div class="article-produit">
+            <a href="tartes.html">
+              <img src="Tartes.jpg" />
+              <h3>Tartes</h3>
+            </a>
+          </div>
+
+          <div class="article-produit">
+            <a href="cafes.html">
+              <img src="cafés.jpg" />
+              <h3>Cafés</h3>
+            </a>
+          </div>
+
+          <div class="article-produit">
+            <a href="crepes.html">
+              <img src="Crêpes.jpg" />
+              <h3>Crêpes</h3>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="carte">
+        <h2>Espace d'étude</h2>
+        <ul>
+          <li>Ambiance calme et musique douce</li>
+          <li>Wi-Fi gratuit et rapide</li>
+          <li>Prises électriques disponibles</li>
+          <li>Tables confortables pour travailler</li>
+        </ul>
+      </div>
+
+      <div class="carte">
+        <h2>Avis de nos clients</h2>
+        <p><strong>Samira :</strong> Un endroit parfait pour étudier.</p>
+        <p><strong>Yassine :</strong> Les pâtisseries sont excellentes.</p>
+        <p><strong>Inès :</strong> L'ambiance est tellement douce !</p>
+      </div>
+
+      <div class="carte">
+        <h2>Laissez votre avis</h2>
+
+        <form action="mailto:rnmdridi9@gmail.com" method="post">
+          <label>Nom :</label>
+          <input type="text" name="nom" required />
+
+          <label>Note (sur 5) :</label>
+          <select name="note" required>
+            <option value="5">⭐⭐⭐⭐⭐ - Excellent</option>
+            <option value="4">⭐⭐⭐⭐ - Très bon</option>
+            <option value="3">⭐⭐⭐ - Bon</option>
+            <option value="2">⭐⭐ - Moyen</option>
+            <option value="1">⭐ - À améliorer</option></select
+          ><br />
+
+          <label>Votre avis :</label>
+          <textarea name="avis" rows="4" required></textarea>
+
+          <button>Publier l'avis</button>
+        </form>
+      </div>
+    </div>
+
+    <footer>
+      © 2025 Ranim's Cozy Café —
+      <a href="mailto:rnmdridi9@gmail.com">Contactez-nous</a>
+    </footer>
+  </body>
+</html>
